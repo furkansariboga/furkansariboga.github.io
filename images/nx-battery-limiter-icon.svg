@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Battery icon">
+  <rect width="128" height="128" rx="28" fill="#1f2a3a"/>
+  <rect x="26" y="40" width="68" height="48" rx="8" fill="none" stroke="#e6e8eb" stroke-width="6"/>
+  <rect x="96" y="54" width="8" height="20" rx="3" fill="#e6e8eb"/>
+  <rect x="35" y="49" width="40" height="30" rx="3" fill="#6fcf97"/>
+  <line x1="80" y1="46" x2="80" y2="82" stroke="#7aa2f7" stroke-width="4" stroke-dasharray="5 4"/>
+</svg>

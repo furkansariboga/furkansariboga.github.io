@@ -1,0 +1,109 @@
+---
+# Processed by Jekyll on GitHub Pages so {{ site.time }} becomes the deploy date.
+---
+<!DOCTYPE html>
+<html lang="en" data-title-en="nx-battery-limiter — Battery charge limiter for Nintendo Switch" data-title-tr="nx-battery-limiter — Nintendo Switch için şarj sınırlayıcı">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="nx-battery-limiter: open-source homebrew that limits battery charging on Nintendo Switch consoles running custom firmware. Unofficial, not affiliated with Nintendo.">
+    <title>nx-battery-limiter — Battery charge limiter for Nintendo Switch</title>
+    <meta name="color-scheme" content="dark light">
+    <script>
+        (function () {
+            var d = document.documentElement, t = null, l = null;
+            try { t = localStorage.getItem("theme"); l = localStorage.getItem("lang"); } catch (e) {}
+            if (t !== "dark" && t !== "light") t = "dark";
+            if (l !== "en" && l !== "tr") l = /^tr\b/i.test(navigator.language || "") ? "tr" : "en";
+            d.setAttribute("data-theme", t);
+            d.setAttribute("data-lang", l);
+            d.lang = l;
+        })();
+    </script>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/site.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html">Asil</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../index.html"><span data-l="en">Home</span><span data-l="tr">Ana sayfa</span></a>
+                <a href="../projects/index.html" aria-current="page"><span data-l="en">All projects</span><span data-l="tr">Tüm projeler</span></a>
+            </nav>
+            <div class="header-controls">
+                <div class="lang-switch" role="group" aria-label="Language / Dil">
+                    <button type="button" data-set-lang="en" lang="en">EN</button>
+                    <button type="button" data-set-lang="tr" lang="tr">TR</button>
+                </div>
+                <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="project-hero">
+                <img class="logo" src="../images/nx-battery-limiter-icon.svg" alt="" width="96" height="96">
+                <div>
+                    <h1>nx-battery-limiter</h1>
+                    <p class="subtitle"><span data-l="en">Battery charge limiter for Nintendo Switch &middot; open-source homebrew</span><span data-l="tr">Nintendo Switch için şarj sınırlayıcı &middot; açık kaynaklı homebrew</span></p>
+                </div>
+            </div>
+            <div class="actions">
+                <a class="button primary" href="https://github.com/furkansariboga/nx-battery-limiter"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub'da incele</span></a>
+                <a class="button" href="https://github.com/furkansariboga/nx-battery-limiter/releases"><span data-l="en">Releases</span><span data-l="tr">Sürümler</span></a>
+            </div>
+            <p class="meta-line" style="margin-top: 12px;"><span data-l="en">Free &middot; Open source (GPL-2.0) &middot; Rust + C++ &middot; Tested on Nintendo Switch Lite and OLED models</span><span data-l="tr">Ücretsiz &middot; Açık kaynak (GPL-2.0) &middot; Rust + C++ &middot; Nintendo Switch Lite ve OLED modellerinde test edildi</span></p>
+
+            <section class="section">
+                <h2 class="section-title"><span data-l="en">What is it?</span><span data-l="tr">Nedir?</span></h2>
+                <p><span data-l="en">Lithium-ion batteries age faster when they are kept at 100%. nx-battery-limiter stops charging the battery at a maximum you choose (20 to 100%), so a console that spends most of its time plugged in or docked keeps a healthier battery.</span><span data-l="tr">Lityum-iyon bataryalar sürekli %100'de tutulduğunda daha hızlı yıpranır. nx-battery-limiter şarjı seçtiğiniz bir üst sınırda (%20 ile %100 arası) durdurur; böylece çoğu zaman şarjda veya dock'ta duran bir konsolun bataryası daha sağlıklı kalır.</span></p>
+                <p><span data-l="en">It consists of a small background service (sysmodule) written in Rust and a settings menu (overlay) written in C++. The service uses the system's own power service commands to pause and resume charging, so the console's built-in safety logic stays in charge.</span><span data-l="tr">Proje, Rust ile yazılmış küçük bir arka plan servisi (sysmodule) ve C++ ile yazılmış bir ayar menüsünden (overlay) oluşur. Servis, şarjı durdurmak ve yeniden başlatmak için sistemin kendi güç servisi komutlarını kullanır; böylece konsolun yerleşik güvenlik mantığı devrede kalır.</span></p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title"><span data-l="en">Features</span><span data-l="tr">Özellikler</span></h2>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>Adjustable limit:</strong> stop charging anywhere from 20% to 100%, set from an overlay menu.</span><span data-l="tr"><strong>Ayarlanabilir sınır:</strong> şarjı %20 ile %100 arasında istediğiniz seviyede durdurun; ayar overlay menüsünden yapılır.</span></li>
+                    <li><span data-l="en"><strong>Limit during sleep:</strong> briefly wakes the console with the system's alarm service so the limit also holds while it sleeps on the charger.</span><span data-l="tr"><strong>Uykuda da sınır:</strong> sistemin alarm servisiyle konsolu kısa süreliğine uyandırır; böylece konsol şarjda uyurken de sınır korunur.</span></li>
+                    <li><span data-l="en"><strong>Battery calibration:</strong> every N cycles it charges to 100% once so the battery gauge stays accurate, similar to how laptops handle it.</span><span data-l="tr"><strong>Batarya kalibrasyonu:</strong> her N döngüde bir kez %100'e kadar şarj ederek batarya göstergesinin doğru kalmasını sağlar; dizüstü bilgisayarlardaki yönteme benzer.</span></li>
+                    <li><span data-l="en"><strong>Fail-safe:</strong> if the service crashes or is stopped, charging is handed back to the system.</span><span data-l="tr"><strong>Güvenli geri dönüş:</strong> servis çökerse veya durdurulursa şarj kontrolü sisteme geri verilir.</span></li>
+                    <li><span data-l="en"><strong>Small footprint:</strong> the background service uses about 100 KiB of memory.</span><span data-l="tr"><strong>Düşük kaynak kullanımı:</strong> arka plan servisi yaklaşık 100 KiB bellek kullanır.</span></li>
+                    <li><span data-l="en"><strong>Tested logic:</strong> the charging and config logic runs as unit tests on a PC.</span><span data-l="tr"><strong>Test edilmiş mantık:</strong> şarj ve ayar mantığı bilgisayarda birim testleriyle çalıştırılır.</span></li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title"><span data-l="en">Requirements</span><span data-l="tr">Gereksinimler</span></h2>
+                <ul class="check-list">
+                    <li><span data-l="en">A Nintendo Switch console that already runs Atmosphère custom firmware on system version 11.0.0 or later.</span><span data-l="tr">Sistem sürümü 11.0.0 veya üzeri olan ve Atmosphère özel yazılımı hâlihazırda kurulu bir Nintendo Switch konsolu.</span></li>
+                    <li><span data-l="en">Ultrahand Overlay (or Tesla Menu) with nx-ovlloader, to open the settings menu.</span><span data-l="tr">Ayar menüsünü açmak için nx-ovlloader ile birlikte Ultrahand Overlay (veya Tesla Menu).</span></li>
+                </ul>
+                <p><span data-l="en">Installation steps are in the <a href="https://github.com/furkansariboga/nx-battery-limiter#install">README on GitHub</a>.</span><span data-l="tr">Kurulum adımları <a href="https://github.com/furkansariboga/nx-battery-limiter#install">GitHub&#39;daki README</a> dosyasında.</span></p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title"><span data-l="en">Disclaimer</span><span data-l="tr">Yasal uyarı</span></h2>
+                <div class="note">
+                    <div data-l="en"><strong>Unofficial homebrew, use at your own risk.</strong><p>This project is not affiliated with, endorsed, sponsored or approved by Nintendo. &ldquo;Nintendo Switch&rdquo; is a trademark of Nintendo, used here only to say which hardware this software runs on. The project contains no Nintendo code, keys, firmware or other copyrighted material, and it does nothing to bypass copy protection.</p></div>
+<div data-l="tr"><strong>Resmî olmayan homebrew; kullanım riski size aittir.</strong><p>Bu proje Nintendo ile bağlantılı değildir; Nintendo tarafından onaylanmamış, desteklenmemiş veya sponsor olunmamıştır. &ldquo;Nintendo Switch&rdquo; Nintendo'nun ticari markasıdır ve burada yalnızca yazılımın hangi donanımda çalıştığını belirtmek için kullanılmıştır. Proje hiçbir Nintendo kodu, anahtarı, yazılımı (firmware) veya telif hakkıyla korunan başka bir materyal içermez ve kopya korumasını aşmaya yönelik hiçbir şey yapmaz.</p></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <span>&copy; {{ site.time | date: "%Y" }} Asil. <span data-l="en">All rights reserved.</span><span data-l="tr">Tüm hakları saklıdır.</span></span>
+            <span><span data-l="en">Last updated:</span><span data-l="tr">Son güncelleme:</span> <time class="site-updated" datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%Y-%m-%d" }}</time></span>
+        </div>
+    </footer>
+</body>
+
+</html>
