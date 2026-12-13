@@ -1,0 +1,690 @@
+/* ==========================================================
+   Asil — personal site
+   Shared stylesheet. Light and dark themes via [data-theme].
+   ========================================================== */
+
+:root {
+    --bg: #ffffff;
+    --bg-subtle: #f6f7f9;
+    --surface: #ffffff;
+    --text: #1a1d23;
+    --text-muted: #5b6270;
+    --border: #e3e6eb;
+    --accent: #2457c5;
+    --accent-hover: #1a43a0;
+    --accent-soft: #eef3fc;
+    --warning-bg: #fff8e6;
+    --warning-border: #e9c46a;
+    --shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+
+    --radius: 10px;
+    --max-width: 760px;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+    color-scheme: light;
+}
+
+[data-theme="dark"] {
+    --bg: #111317;
+    --bg-subtle: #171a1f;
+    --surface: #181b21;
+    --text: #e6e8eb;
+    --text-muted: #9aa1ad;
+    --border: #2a2f37;
+    --accent: #7aa2f7;
+    --accent-hover: #a3bffa;
+    --accent-soft: #1c2433;
+    --warning-bg: #2a2415;
+    --warning-border: #7a6428;
+    --shadow: none;
+
+    color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--text);
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 0 0 0.5rem;
+}
+
+h2 {
+    font-size: 1.3rem;
+    margin: 0 0 1rem;
+}
+
+h3 {
+    font-size: 1.05rem;
+    margin: 1.75rem 0 0.6rem;
+}
+
+p {
+    margin: 0 0 1rem;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.muted {
+    color: var(--text-muted);
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+    border-bottom: 1px solid var(--border);
+    background: var(--bg);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 64px;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--text);
+}
+
+.brand:hover {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.site-nav {
+    display: flex;
+    gap: 4px;
+    margin-left: auto;
+}
+
+.site-nav a {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.site-nav a:hover {
+    color: var(--text);
+    background: var(--bg-subtle);
+    text-decoration: none;
+}
+
+.site-nav a[aria-current="page"] {
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* ---------- Language ---------- */
+
+html[data-lang="en"] [data-l="tr"],
+html[data-lang="tr"] [data-l="en"] {
+    display: none !important;
+}
+
+.header-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lang-switch {
+    display: inline-flex;
+    height: 36px;
+    padding: 3px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+}
+
+.lang-switch button {
+    min-width: 34px;
+    padding: 0 8px;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.lang-switch button:hover {
+    color: var(--text);
+}
+
+html[data-lang="en"] .lang-switch [data-set-lang="en"],
+html[data-lang="tr"] .lang-switch [data-set-lang="tr"] {
+    background: var(--bg-subtle);
+    color: var(--text);
+}
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    background: var(--bg-subtle);
+}
+
+.theme-toggle svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Show the icon of the theme you will switch TO */
+.theme-toggle .icon-sun {
+    display: none;
+}
+
+[data-theme="dark"] .theme-toggle .icon-sun {
+    display: block;
+}
+
+[data-theme="dark"] .theme-toggle .icon-moon {
+    display: none;
+}
+
+/* ---------- Main layout ---------- */
+
+main {
+    padding: 56px 0 72px;
+}
+
+.section {
+    padding: 40px 0 0;
+}
+
+.section + .section {
+    margin-top: 40px;
+    border-top: 1px solid var(--border);
+}
+
+.section-title {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin: 0 0 1.25rem;
+}
+
+/* ---------- Home: intro ---------- */
+
+.intro h1 {
+    font-size: 2.25rem;
+}
+
+.intro .lead {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+}
+
+/* ---------- Project cards ---------- */
+
+.project-list {
+    display: grid;
+    gap: 16px;
+}
+
+.project-card {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.project-card > a:first-child {
+    flex: 0 0 64px;
+}
+
+.project-card .logo {
+    display: block;
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+}
+
+.project-card h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1.15rem;
+}
+
+.project-card h3 a {
+    color: var(--text);
+}
+
+.project-card p {
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    margin-left: 6px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    vertical-align: middle;
+}
+
+/* ---------- Project page header ---------- */
+
+.project-hero {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 8px;
+}
+
+.project-hero .logo {
+    width: 96px;
+    height: 96px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    flex: 0 0 96px;
+}
+
+.project-hero h1 {
+    margin-bottom: 0.25rem;
+}
+
+.project-hero .subtitle {
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: 1px solid var(--border);
+    color: var(--text);
+    background: var(--surface);
+}
+
+.button:hover {
+    text-decoration: none;
+    color: var(--text);
+    background: var(--bg-subtle);
+}
+
+.button.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+}
+
+[data-theme="dark"] .button.primary {
+    color: #0f1420;
+}
+
+.button.primary:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+/* ---------- Lists, notes, quote ---------- */
+
+.check-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1rem;
+}
+
+.check-list li {
+    position: relative;
+    padding-left: 26px;
+    margin-bottom: 0.55rem;
+}
+
+.check-list li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 0.55em;
+    width: 12px;
+    height: 7px;
+    border-left: 2px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
+    transform: rotate(-45deg);
+}
+
+blockquote {
+    margin: 0 0 1.25rem;
+    padding: 4px 0 4px 18px;
+    border-left: 3px solid var(--accent);
+}
+
+blockquote p {
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+}
+
+blockquote cite {
+    font-size: 0.9rem;
+    font-style: normal;
+    color: var(--text-muted);
+}
+
+.note {
+    padding: 16px 18px;
+    border: 1px solid var(--warning-border);
+    background: var(--warning-bg);
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+}
+
+.note p:last-child {
+    margin-bottom: 0;
+}
+
+.note > strong:first-child {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.meta-line {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* ---------- Screenshots ---------- */
+
+.screenshots {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 24px;
+    margin: 0;
+}
+
+.screenshots.single {
+    grid-template-columns: minmax(0, 260px);
+}
+
+.screenshots figure {
+    margin: 0;
+}
+
+.screenshots img {
+    display: block;
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.screenshots figcaption {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+/* ---------- Long-form documents (privacy policies) ---------- */
+
+.doc h1 {
+    font-size: 1.9rem;
+}
+
+.doc h2 {
+    font-size: 1.15rem;
+    margin: 2rem 0 0.6rem;
+}
+
+.doc ul {
+    padding-left: 1.25rem;
+}
+
+.doc li {
+    margin-bottom: 0.5rem;
+}
+
+code {
+    font-size: 0.9em;
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+}
+
+.doc .lang-block + .lang-block {
+    margin-top: 48px;
+    padding-top: 40px;
+    border-top: 1px solid var(--border);
+}
+
+.doc .lang-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.lang-jump {
+    display: flex;
+    gap: 8px;
+    margin: 0 0 8px;
+}
+
+.lang-jump a {
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text-muted);
+}
+
+.lang-jump a:hover {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.contact-card {
+    padding: 16px 18px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-subtle);
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0 40px;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.site-footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 24px;
+}
+
+.site-footer a {
+    color: var(--text-muted);
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 560px) {
+    .container {
+        padding: 0 18px;
+    }
+
+    main {
+        padding-top: 36px;
+    }
+
+    .header-inner {
+        flex-wrap: wrap;
+        height: auto;
+        padding-top: 12px;
+        padding-bottom: 8px;
+        gap: 8px;
+    }
+
+    .header-controls {
+        margin-left: auto;
+    }
+
+    .site-nav {
+        order: 3;
+        width: 100%;
+        margin-left: -7px;
+    }
+
+    .site-nav a {
+        padding: 6px 7px;
+        font-size: 0.9rem;
+    }
+
+    .intro h1 {
+        font-size: 1.85rem;
+    }
+
+    .project-card {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .project-hero {
+        gap: 16px;
+    }
+
+    .project-hero .logo {
+        width: 72px;
+        height: 72px;
+        flex-basis: 72px;
+    }
+
+    .project-hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .screenshots {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+}
+
+.doc .lead {
+    font-size: 1.05rem;
+}
+
+.lead {
+    font-size: 1.1rem;
+}
+
+.section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 1.25rem;
+}
+
+.section-head .section-title {
+    margin: 0;
+}
+
+.section-head a {
+    font-size: 0.95rem;
+    font-weight: 500;
+}

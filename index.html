@@ -1,248 +1,101 @@
+---
+# Processed by Jekyll on GitHub Pages so {{ site.time }} becomes the deploy date.
+---
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="Asil — Mechanical Engineering Student &amp; App Developer" data-title-tr="Asil — Makine Mühendisliği Öğrencisi ve Uygulama Geliştirici">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Asil's Personal Website - Mechanical Engineering Student, Software Projects and Engineering Tools">
-    <title>Welcome to Asil's Homepage!</title>
-    <style>
-        body {
-            background-color: #282a36;
-            color: #50fa7b;
-            font-family: "Courier New", Courier, monospace;
-            margin: 0;
-            padding: 0;
-        }
-
-        a {
-            color: #bd93f9;
-        }
-
-        a:visited {
-            color: #ffb86c;
-        }
-
-        a:hover {
-            color: #ff79c6;
-        }
-
-        hr {
-            border: none;
-            border-top: 2px dashed #50fa7b;
-            margin: 15px 0;
-        }
-
-        .center {
-            text-align: center;
-        }
-
-        .marquee-text {
-            color: #ff79c6;
-            font-size: 14px;
-            font-weight: bold;
-        }
-
-        table.main {
-            width: 700px;
-            margin: 0 auto;
-            border: 3px ridge #6272a4;
-            background-color: #44475a;
-            padding: 10px;
-        }
-
-        table.project-list {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        table.project-list td {
-            padding: 8px;
-            border: 1px solid #50fa7b;
-            vertical-align: top;
-        }
-
-        table.project-list td.icon-cell {
-            width: 80px;
-            text-align: center;
-        }
-
-        .blink {
-            animation: blinker 1s linear infinite;
-        }
-
-        @keyframes blinker {
-            50% {
-                opacity: 0;
-            }
-        }
-
-        .star {
-            color: #f1fa8c;
-        }
-
-        .section-header {
-            background-color: #282a36;
-            color: #f8f8f2;
-            padding: 5px 10px;
-            font-size: 18px;
-            font-weight: bold;
-            border: 2px outset #6272a4;
-        }
-
-        img {
-            border: 2px solid #50fa7b;
-        }
-
-        .counter {
-            font-size: 11px;
-            color: #6272a4;
-            text-align: center;
-            margin-top: 10px;
-        }
-
-        .nav-bar {
-            background-color: #282a36;
-            border: 2px outset #6272a4;
-            padding: 5px;
-            text-align: center;
-        }
-
-        .nav-bar a {
-            color: #f8f8f2;
-            text-decoration: none;
-            margin: 0 10px;
-            font-weight: bold;
-        }
-
-        .nav-bar a:hover {
-            color: #f1fa8c;
-            text-decoration: underline;
-        }
-    </style>
+    <meta name="description" content="Asil's Personal Website - Mechanical Engineering Student, Software Projects and Engineering Tools">
+    <title>Asil — Mechanical Engineering Student &amp; App Developer</title>
+    <meta name="color-scheme" content="dark light">
+    <script>
+        (function () {
+            var d = document.documentElement, t = null, l = null;
+            try { t = localStorage.getItem("theme"); l = localStorage.getItem("lang"); } catch (e) {}
+            if (t !== "dark" && t !== "light") t = "dark";
+            if (l !== "en" && l !== "tr") l = /^tr\b/i.test(navigator.language || "") ? "tr" : "en";
+            d.setAttribute("data-theme", t);
+            d.setAttribute("data-lang", l);
+            d.lang = l;
+        })();
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/site.js" defer></script>
 </head>
 
 <body>
-
-    <br>
-    <table class="main" cellpadding="10" cellspacing="0">
-        <tr>
-            <td>
-                <!-- HEADER -->
-                <div class="center">
-                    <span class="star">&#9733;&#9733;&#9733;</span>
-                    <span style="font-size: 28px; color: #f8f8f2; font-weight: bold;">
-                        Welcome to Asil's Homepage!
-                    </span>
-                    <span class="star">&#9733;&#9733;&#9733;</span>
-                    <br><br>
-                    <marquee class="marquee-text" scrollamount="4">
-                        *** Welcome! This page is best viewed with your imagination! *** Engineering + Code = Awesome
-                        ***
-                    </marquee>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Asil</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="index.html" aria-current="page"><span data-l="en">Home</span><span data-l="tr">Ana sayfa</span></a>
+                <a href="projects/index.html"><span data-l="en">All projects</span><span data-l="tr">Tüm projeler</span></a>
+            </nav>
+            <div class="header-controls">
+                <div class="lang-switch" role="group" aria-label="Language / Dil">
+                    <button type="button" data-set-lang="en" lang="en">EN</button>
+                    <button type="button" data-set-lang="tr" lang="tr">TR</button>
                 </div>
+                <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
 
-                <hr>
+    <main>
+        <div class="container">
+            <section class="intro">
+                <h1><span data-l="en">Hi, I'm Asil.</span><span data-l="tr">Merhaba, ben Asil.</span></h1>
+                <p class="lead"><span data-l="en">4th year Mechanical Engineering student building mobile apps and engineering tools.</span><span data-l="tr">Mobil uygulamalar ve mühendislik araçları geliştiren 4. sınıf Makine Mühendisliği öğrencisiyim.</span></p>
+                <p><span data-l="en">I love building things, whether it's physical machines or software applications. On this site you'll find the projects, tools and apps I've been working on.</span><span data-l="tr">Fiziksel makineler olsun, yazılım olsun, bir şeyler üretmeyi seviyorum. Bu sitede üzerinde çalıştığım projeleri, araçları ve uygulamaları bulabilirsiniz.</span></p>
+                <p><span data-l="en">I develop mobile apps and engineering tools in my spare time. My goal is to make engineering education more accessible and fun for everyone.</span><span data-l="tr">Boş zamanlarımda mobil uygulamalar ve mühendislik araçları geliştiriyorum. Amacım mühendislik eğitimini herkes için daha erişilebilir ve keyifli hale getirmek.</span></p>
+            </section>
 
-                <!-- NAVIGATION -->
-                <div class="nav-bar">
-                    <a href="index.html">[ Home ]</a>
-                    <a href="projects/asilmech.html">[ ASILMECH ]</a>
-                    <a href="projects/ayik.html">[ AYIK ]</a>
+            <section class="section" id="projects">
+                <div class="section-head">
+                    <h2 class="section-title"><span data-l="en">Latest projects</span><span data-l="tr">Son projeler</span></h2>
+                    <a href="projects/index.html"><span data-l="en">All projects &rarr;</span><span data-l="tr">Tüm projeler &rarr;</span></a>
                 </div>
+                <div class="project-list">
+                    <article class="project-card">
+                        <a href="projects/nx-battery-limiter.html"><img class="logo" src="images/nx-battery-limiter-icon.svg" alt="" width="64" height="64"></a>
+                        <div>
+                            <h3><a href="projects/nx-battery-limiter.html">nx-battery-limiter</a><span class="tag"><span data-l="en">New</span><span data-l="tr">Yeni</span></span></h3>
+                            <p><span data-l="en">Homebrew battery charge limiter for Nintendo Switch. Stops charging at a limit you choose, also during sleep, and calibrates the battery gauge now and then. Written in Rust and C++.</span><span data-l="tr">Nintendo Switch için homebrew şarj sınırlayıcı. Şarjı seçtiğiniz seviyede, uyku modunda da durdurur ve batarya göstergesini ara sıra kalibre eder. Rust ve C++ ile yazıldı.</span></p>
+                            <div class="links">
+                                <a href="projects/nx-battery-limiter.html"><span data-l="en">Read more</span><span data-l="tr">Detaylar</span></a>
+                                <a href="https://github.com/furkansariboga/nx-battery-limiter">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
 
-                <hr>
-
-                <!-- ABOUT ME -->
-                <div class="section-header">&#128075; About Me</div>
-                <br>
-                <p>
-                    Hey! My name is <b style="color: #f8f8f2;">Asil</b>.
-                </p>
-                <p>
-                    I'm a <b style="color: #8be9fd;">4th year Mechanical Engineering student</b> and this is my personal
-                    website!
-                    I love building things &mdash; whether it's physical machines or software applications.
-                    On this page you'll find my projects, tools, and apps that I've been working on.
-                </p>
-                <p>
-                    I develop mobile apps and engineering tools in my spare time.
-                    My goal is to make engineering education more accessible and fun for everyone.
-                </p>
-                <p>
-                    Feel free to look around and check out my projects below!
-                </p>
-
-                <hr>
-
-                <!-- PROJECTS LIST -->
-                <div class="section-header">&#128187; My Projects</div>
-                <br>
-                <table class="project-list">
-                    <tr>
-                        <td class="icon-cell">
-                            <a href="projects/ayik.html">
-                                <img src="images/AYIK-logo.png" alt="AYIK Logo" width="64" height="64">
-                            </a>
-                        </td>
-                        <td>
-                            <span class="blink" style="color: #ff5555;">&#9658; NEW!</span>
-                            <a href="projects/ayik.html" style="font-size: 18px; font-weight: bold;">AYIK</a>
-                            <br>
-                            <span style="color: #f8f8f2;">
-                                An open-source, 100% private on-device habit and sobriety tracking app for Android.
-                                Track streaks down to the second, calculate money and time saved, and maintain total privacy with offline storage.
-                            </span>
-                            <br><br>
-                            <a href="https://play.google.com/store/apps/details?id=io.github.furkansariboga.ayik&amp;pcampaignid=web_share">&#11015;
-                                Download on Google Play</a>
-                            &nbsp;|&nbsp;
-                            <a href="https://github.com/furkansariboga/AYIK">&#128187; GitHub</a>
-                            &nbsp;|&nbsp;
-                            <a href="projects/ayik.html">Read more &gt;&gt;</a>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td class="icon-cell">
-                            <a href="projects/asilmech.html">
-                                <img src="images/ASILMECH-logo.png" alt="ASILMECH Logo" width="64" height="64">
-                            </a>
-                        </td>
-                        <td>
-                            <a href="projects/asilmech.html" style="font-size: 18px; font-weight: bold;">ASILMECH</a>
-                            <br>
-                            <span style="color: #f8f8f2;">
-                                A mobile app for quick and effective engineering calculations.
-                                Includes tools like resistor color code solver, beam bending, Mohr's circle, and more!
-                                Built for students, by a student.
-                            </span>
-                            <br><br>
-                            <a href="https://play.google.com/store/apps/details?id=com.furkansariboga.asilmech">&#11015;
-                                Download on Google Play</a>
-                            &nbsp;|&nbsp;
-                            <a href="projects/asilmech.html">Read more &gt;&gt;</a>
-                        </td>
-                    </tr>
-                </table>
-
-                <hr>
-
-                <!-- FOOTER -->
-                <div class="center">
-                    <p style="color: #6272a4; font-size: 12px;">
-                        &#169; 2026 Asil. All rights reserved.<br>
-                        Last updated: April 2026<br>
-                        <br>
-                        <img src="https://web.archive.org/web/2009/http://www.interspire.com/content/wp-content/uploads/2006/09/best_viewed_with_ie.gif"
-                            alt="" width="88" height="31" style="border: 0;" onerror="this.style.display='none'">
-                    </p>
+                    <article class="project-card">
+                        <a href="projects/ayik.html"><img class="logo" src="images/AYIK-logo.png" alt="" width="64" height="64"></a>
+                        <div>
+                            <h3><a href="projects/ayik.html">AYIK</a></h3>
+                            <p><span data-l="en">An open-source, 100% private on-device habit and sobriety tracking app for Android. Track streaks down to the second, calculate money and time saved, and maintain total privacy with offline storage.</span><span data-l="tr">Android için açık kaynaklı, tamamen cihaz üzerinde çalışan, %100 gizli bir alışkanlık ve bağımlılıktan uzak kalma takip uygulaması. Serilerinizi saniyesine kadar takip edin, biriktirdiğiniz parayı ve zamanı hesaplayın; tüm veriler çevrimdışı ve size özel kalır.</span></p>
+                            <div class="links">
+                                <a href="projects/ayik.html"><span data-l="en">Read more</span><span data-l="tr">Detaylar</span></a>
+                                <a href="https://play.google.com/store/apps/details?id=io.github.furkansariboga.ayik&amp;pcampaignid=web_share">Google Play</a>
+                                <a href="https://github.com/furkansariboga/AYIK">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
                 </div>
-            </td>
-        </tr>
-    </table>
-    <br>
+            </section>
+        </div>
+    </main>
 
+    <footer class="site-footer">
+        <div class="container">
+            <span>&copy; {{ site.time | date: "%Y" }} Asil. <span data-l="en">All rights reserved.</span><span data-l="tr">Tüm hakları saklıdır.</span></span>
+            <span><span data-l="en">Last updated:</span><span data-l="tr">Son güncelleme:</span> <time class="site-updated" datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%Y-%m-%d" }}</time></span>
+        </div>
+    </footer>
 </body>
 
 </html>
