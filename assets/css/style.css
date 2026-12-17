@@ -688,3 +688,68 @@ code {
     font-size: 0.95rem;
     font-weight: 500;
 }
+
+/* ---------- Portfolio ---------- */
+
+.portfolio-icon-wrap {
+    flex: 0 0 64px;
+}
+
+.portfolio-icon {
+    padding: 14px;
+    color: var(--accent);
+    background: var(--accent-soft);
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skill-list li {
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 2px 10px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--text-muted);
+    background: var(--bg-subtle);
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.video-grid figure {
+    margin: 0;
+}
+
+.video-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--bg-subtle);
+}
+
+.video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-grid figcaption {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 6px;
+}
