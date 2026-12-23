@@ -481,6 +481,22 @@ blockquote cite {
     color: var(--text-muted);
 }
 
+.command {
+    margin: 0 0 1rem;
+    padding: 14px 16px;
+    overflow-x: auto;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.command code {
+    padding: 0;
+    border: 0;
+    background: none;
+    white-space: pre;
+}
+
 /* ---------- Screenshots ---------- */
 
 .screenshots {
