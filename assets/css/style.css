@@ -643,6 +643,7 @@ code {
     .site-nav {
         order: 3;
         width: 100%;
+        flex-wrap: wrap;
         margin-left: -7px;
     }
 
