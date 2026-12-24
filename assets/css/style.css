@@ -656,15 +656,7 @@ code {
 
 /* ---------- Small screens ---------- */
 
-@media (max-width: 560px) {
-    .container {
-        padding: 0 18px;
-    }
-
-    main {
-        padding-top: 36px;
-    }
-
+@media (max-width: 740px) {
     .header-inner {
         flex-wrap: wrap;
         height: auto;
@@ -682,6 +674,16 @@ code {
         width: 100%;
         flex-wrap: wrap;
         margin-left: -7px;
+    }
+}
+
+@media (max-width: 560px) {
+    .container {
+        padding: 0 18px;
+    }
+
+    main {
+        padding-top: 36px;
     }
 
     .site-nav a {

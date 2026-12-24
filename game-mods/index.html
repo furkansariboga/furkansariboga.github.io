@@ -1,0 +1,87 @@
+---
+# Processed by Jekyll on GitHub Pages so {{ site.time }} becomes the deploy date.
+---
+<!DOCTYPE html>
+<html lang="en" data-title-en="Game Mods — Asil" data-title-tr="Oyun modları — Asil">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Asil's game mods: small, free and open-source mods, listed by game.">
+    <title>Game Mods — Asil</title>
+    <meta name="color-scheme" content="dark light">
+    <script>
+        (function () {
+            var d = document.documentElement, t = null, l = null;
+            try { t = localStorage.getItem("theme"); l = localStorage.getItem("lang"); } catch (e) {}
+            if (t !== "dark" && t !== "light") t = "dark";
+            if (l !== "en" && l !== "tr") l = /^tr\b/i.test(navigator.language || "") ? "tr" : "en";
+            d.setAttribute("data-theme", t);
+            d.setAttribute("data-lang", l);
+            d.lang = l;
+        })();
+    </script>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/site.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html">Asil</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../index.html"><span data-l="en">Home</span><span data-l="tr">Ana sayfa</span></a>
+                <a href="../projects/index.html"><span data-l="en">All projects</span><span data-l="tr">Tüm projeler</span></a>
+                <a href="../portfolio/index.html"><span data-l="en">Portfolio</span><span data-l="tr">Portfolyo</span></a>
+                <a href="../research/index.html"><span data-l="en">Research</span><span data-l="tr">Araştırmalar</span></a>
+                <a href="../game-mods/index.html" aria-current="page"><span data-l="en">Game Mods</span><span data-l="tr">Oyun modları</span></a>
+            </nav>
+            <div class="header-controls">
+                <div class="lang-switch" role="group" aria-label="Language / Dil">
+                    <button type="button" data-set-lang="en" lang="en">EN</button>
+                    <button type="button" data-set-lang="tr" lang="tr">TR</button>
+                </div>
+                <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1><span data-l="en">Game Mods</span><span data-l="tr">Oyun modları</span></h1>
+            <p class="lead muted"><span data-l="en">Small, free mods, listed by game.</span><span data-l="tr">Oyunlara göre sıralanmış küçük, ücretsiz modlar.</span></p>
+
+            <!-- One section per game. To add a mod, copy an <article> inside its game's project-list. -->
+            <section class="section" id="repo" style="margin-top: 40px;">
+                <h2 class="section-title">R.E.P.O.</h2>
+                <div class="project-list">
+                    <article class="project-card" id="dead-player-map">
+                        <img class="logo" src="../images/dead-player-map-icon.png" alt="" width="64" height="64">
+                        <div>
+                            <h3>Dead Player Map<span class="tag"><span data-l="en">New</span><span data-l="tr">Yeni</span></span></h3>
+                            <p class="meta-line"><span data-l="en">Version 1.1.3 &middot; MIT license &middot; Needs BepInEx</span><span data-l="tr">Sürüm 1.1.3 &middot; MIT lisansı &middot; BepInEx gerektirir</span></p>
+                            <p><span data-l="en">When you are dead and watching a teammate, hold the map key (Tab by default) to see the map at their position. It is the game's own map, and it switches when you switch players. Only the person who wants the map needs the mod.</span><span data-l="tr">Öldükten sonra bir takım arkadaşınızı izlerken harita tuşunu (varsayılan: Tab) basılı tutun; harita onun konumunda açılır. Oyunun kendi haritasını kullanır ve izlediğiniz oyuncuyu değiştirdiğinizde harita da değişir. Modu yalnızca haritayı görmek isteyen kişinin kurması yeterlidir.</span></p>
+                            <p><span data-l="en">Tested in the real game with simulated teammates, not yet in an online match with other people. Made with the help of generative AI (Claude).</span><span data-l="tr">Gerçek oyunda, simüle edilmiş takım arkadaşlarıyla test edildi; başka kişilerle çevrim içi bir maçta henüz denenmedi. Üretken yapay zekâ (Claude) yardımıyla yapıldı.</span></p>
+                            <div class="links">
+                                <a href="https://github.com/furkansariboga/repo-qol/tree/main/DeadPlayerMap"><span data-l="en">Code and instructions on GitHub</span><span data-l="tr">Kod ve kurulum bilgisi GitHub'da</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <p class="meta-line" style="margin-top: 24px;"><span data-l="en">Unofficial fan-made mods, not affiliated with the developers of R.E.P.O. They contain no game files.</span><span data-l="tr">Resmî olmayan hayran yapımı modlardır; R.E.P.O. geliştiricileriyle bağlantılı değildir. Oyun dosyası içermezler.</span></p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <span>&copy; {{ site.time | date: "%Y" }} Asil. <span data-l="en">All rights reserved.</span><span data-l="tr">Tüm hakları saklıdır.</span></span>
+            <span><span data-l="en">Last updated:</span><span data-l="tr">Son güncelleme:</span> <time class="site-updated" datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%Y-%m-%d" }}</time></span>
+        </div>
+    </footer>
+</body>
+
+</html>
