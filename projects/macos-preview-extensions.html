@@ -1,0 +1,305 @@
+---
+# Processed by Jekyll on GitHub Pages so {{ site.time }} becomes the deploy date.
+---
+<!DOCTYPE html>
+<html lang="en" data-title-en="macOS Preview Extensions — see more file types in Finder" data-title-tr="macOS Preview Eklentileri — Finder&#39;da daha çok dosya türünü görün">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="macOS Preview Extensions: free and open-source Quick Look apps that preview more file types in Finder.">
+    <title>macOS Preview Extensions — see more file types in Finder</title>
+    <meta name="color-scheme" content="dark light">
+    <script>
+        (function () {
+            var d = document.documentElement, t = null, l = null;
+            try { t = localStorage.getItem("theme"); l = localStorage.getItem("lang"); } catch (e) {}
+            if (t !== "dark" && t !== "light") t = "dark";
+            if (l !== "en" && l !== "tr") l = /^tr\b/i.test(navigator.language || "") ? "tr" : "en";
+            d.setAttribute("data-theme", t);
+            d.setAttribute("data-lang", l);
+            d.lang = l;
+        })();
+    </script>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/site.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html">Asil</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="../index.html"><span data-l="en">Home</span><span data-l="tr">Ana sayfa</span></a>
+                <a href="../projects/index.html" aria-current="page"><span data-l="en">All projects</span><span data-l="tr">Tüm projeler</span></a>
+                <a href="../portfolio/index.html"><span data-l="en">Portfolio</span><span data-l="tr">Portfolyo</span></a>
+            </nav>
+            <div class="header-controls">
+                <div class="lang-switch" role="group" aria-label="Language / Dil">
+                    <button type="button" data-set-lang="en" lang="en">EN</button>
+                    <button type="button" data-set-lang="tr" lang="tr">TR</button>
+                </div>
+                <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1><span data-l="en">macOS Preview Extensions</span><span data-l="tr">macOS Preview Eklentileri</span></h1>
+            <p class="lead muted"><span data-l="en">A set of small macOS apps, one for each kind of file. Select a file in Finder, press Space, and look at it without opening another program.</span><span data-l="tr">Her dosya türü için ayrı bir küçük macOS uygulamasından oluşan paket. Finder&#39;da bir dosya seçip boşluk tuşuna basın; başka bir program açmadan içine bakın.</span></p>
+            <p class="meta-line"><span data-l="en">Free &middot; Open source (MIT) &middot; macOS 10.15 or later on Intel, macOS 11 or later on Apple Silicon</span><span data-l="tr">Ücretsiz &middot; Açık kaynak (MIT) &middot; Intel&#39;de macOS 10.15 ve sonrası, Apple Silicon&#39;da macOS 11 ve sonrası</span></p>
+            <section class="section" id="all">
+                <h2 class="section-title"><span data-l="en">Install all of them</span><span data-l="tr">Hepsini birden kurma</span></h2>
+                <p><span data-l="en">Run these three lines in Terminal. The first one tells Homebrew to trust every cask in this tap; without it, Homebrew refuses the apps in the set. The last one opens each app once, so that macOS finds its extension.</span><span data-l="tr">Terminal&#39;de şu üç satırı çalıştırın. İlki Homebrew&#39;a bu tap&#39;teki tüm uygulama paketlerine (cask) güvenmesini söyler; o olmadan Homebrew paketteki uygulamaları kurmaz. Sonuncusu her uygulamayı bir kez açar; macOS eklentileri böylece bulur.</span></p>
+                <pre class="command" tabindex="0"><code>brew trust furkansariboga/tap
+brew install --cask furkansariboga/tap/asil-preview-toolkit
+open /Applications/*"Quick Look.app"</code></pre>
+                <ul class="check-list">
+                    <li><span data-l="en">Run the last line again after each <code>brew upgrade</code>. It also opens CAD Quick Look if you have it.</span><span data-l="tr">Son satırı her <code>brew upgrade</code> sonrasında yeniden çalıştırın. CAD Quick Look kuruluysa onu da açar.</span></li>
+                    <li><span data-l="en">Apps that you already installed are kept.</span><span data-l="tr">Önceden kurduğunuz uygulamalar olduğu gibi kalır.</span></li>
+                    <li><span data-l="en">To update the apps, run <code>brew upgrade</code>. Upgrading only the set does not update them.</span><span data-l="tr">Uygulamaları güncellemek için <code>brew upgrade</code> çalıştırın. Yalnızca paketi güncellemek uygulamaları güncellemez.</span></li>
+                    <li><span data-l="en">To remove a single app, uninstall the set first. This keeps the apps; then uninstall the one you do not want.</span><span data-l="tr">Tek bir uygulamayı kaldırmak için önce paketi kaldırın. Uygulamalar yerinde kalır; sonra istemediğinizi kaldırın.</span></li>
+                </ul>
+                <p><span data-l="en">To install only some of them, use the command under each app.</span><span data-l="tr">Yalnızca bazılarını kurmak için her uygulamanın altındaki komutu kullanın.</span></p>
+            </section>
+            <div class="actions">
+                <a class="button" href="#drawing-quick-look"><span data-l="en">Drawings</span><span data-l="tr">Teknik çizimler</span></a>
+                <a class="button" href="#gcode-quick-look"><span data-l="en">G-code</span><span data-l="tr">G-code</span></a>
+                <a class="button" href="#fcstd-quick-look"><span data-l="en">FCStd</span><span data-l="tr">FCStd</span></a>
+                <a class="button" href="#mesh-quick-look"><span data-l="en">Simulation meshes</span><span data-l="tr">Analiz ağları</span></a>
+                <a class="button" href="#circuit-quick-look"><span data-l="en">Circuits</span><span data-l="tr">Devreler</span></a>
+                <a class="button" href="#pcb-layer-quick-look"><span data-l="en">PCB layers</span><span data-l="tr">PCB katmanları</span></a>
+                <a class="button" href="#data-quick-look"><span data-l="en">Data files</span><span data-l="tr">Veri dosyaları</span></a>
+                <a class="button" href="#markdown-quick-look"><span data-l="en">Markdown</span><span data-l="tr">Markdown</span></a>
+            </div>
+
+            <section class="section" id="drawing-quick-look">
+                <div class="project-hero">
+                    <img class="logo" src="../images/drawing-quick-look-icon.png" alt="" width="96" height="96">
+                    <div>
+                        <h2>Drawing Quick Look</h2>
+                        <p class="subtitle"><span data-l="en">DXF drawings (.dxf), text and binary</span><span data-l="tr">DXF çizimleri (.dxf), metin ve ikili</span></p>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;"><span data-l="en">Select a DXF file in Finder, press Space, then zoom and move the drawing, or rotate it if it is 3D.</span><span data-l="tr">Finder&#39;da bir DXF dosyası seçip boşluk tuşuna basın; çizimi yakınlaştırın, taşıyın, 3B ise döndürün.</span></p>
+                <div class="screenshots" style="grid-template-columns: minmax(0, 1fr); margin: 20px 0;">
+                    <figure>
+                        <img src="../images/drawing-quick-look-preview.png" alt="" loading="lazy" width="1586" height="1040">
+                        <figcaption><span data-l="en">A drawing of a plate with dimensions, a hatch and center lines</span><span data-l="tr">Ölçüleri, taraması ve eksen çizgileri olan bir plaka çizimi</span></figcaption>
+                    </figure>
+                </div>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>Drawing content:</strong> layers, colors, line types, hatches, text, dimensions and blocks.</span><span data-l="tr"><strong>Çizim içeriği:</strong> katmanlar, renkler, çizgi tipleri, taramalar, yazılar, ölçüler ve bloklar.</span></li>
+                    <li><span data-l="en"><strong>Text:</strong> Turkish letters and older code pages are shown.</span><span data-l="tr"><strong>Yazılar:</strong> Türkçe karakterler ve eski kod sayfaları desteklenir.</span></li>
+                    <li><span data-l="en"><strong>Light and dark:</strong> colors that are hard to see get more contrast. Finder also gets thumbnails.</span><span data-l="tr"><strong>Açık ve koyu görünüm:</strong> zor görünen renklerin kontrastı artırılır. Finder&#39;da küçük resimler de görünür.</span></li>
+                </ul>
+                <p class="meta-line"><span data-l="en">Not drawn: ACIS solids, surfaces, regions, images, PDF underlays, OLE objects and external references. The app names what it left out.</span><span data-l="tr">Çizilmeyenler: ACIS katıları, yüzeyler, bölgeler, resimler, PDF altlıkları, OLE nesneleri ve dış referanslar. Uygulama neyi çizmediğini yazar.</span></p>
+                <pre class="command" tabindex="0"><code>brew install --cask furkansariboga/tap/drawing-quick-look</code></pre>
+                <p><a href="https://github.com/furkansariboga/drawing-quick-look"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub&#39;da incele</span></a></p>
+            </section>
+
+            <section class="section" id="gcode-quick-look">
+                <div class="project-hero">
+                    <img class="logo" src="../images/gcode-quick-look-icon.png" alt="" width="96" height="96">
+                    <div>
+                        <h2>G-code Quick Look</h2>
+                        <p class="subtitle"><span data-l="en">G-code for 3D printing and CNC (.gcode, .bgcode, .nc, .cnc, .ngc, .tap and others)</span><span data-l="tr">3B baskı ve CNC için G-code (.gcode, .bgcode, .nc, .cnc, .ngc, .tap ve diğerleri)</span></p>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;"><span data-l="en">Select a G-code file in Finder, press Space, and see its tool path in 3D. Rotate, move and zoom it, and go through it with a slider.</span><span data-l="tr">Finder&#39;da bir G-code dosyası seçip boşluk tuşuna basın, takım yolunu 3B olarak görün. Döndürün, taşıyın, yakınlaştırın ve kaydırıcıyla adım adım inceleyin.</span></p>
+                <div class="screenshots" style="grid-template-columns: minmax(0, 1fr); margin: 20px 0;">
+                    <figure>
+                        <img src="../images/gcode-quick-look-preview.png" alt="" loading="lazy" width="2250" height="800">
+                        <figcaption><span data-l="en">A 3D print at layer 75 of 100, and the tool path of a milled plate</span><span data-l="tr">100 katmanın 75.&#39;sinde bir 3B baskı ve frezelenen bir plakanın takım yolu</span></figcaption>
+                    </figure>
+                </div>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>3D printing:</strong> lines colored by feature, such as outer wall or infill, if the slicer writes it in the file; other files are colored by height. A slider goes through the layers.</span><span data-l="tr"><strong>3B baskı:</strong> dilimleyici dosyaya yazdıysa çizgiler dış duvar veya dolgu gibi türüne göre, yoksa yüksekliğe göre renklenir. Kaydırıcı katmanlar arasında gezdirir.</span></li>
+                    <li><span data-l="en"><strong>CNC:</strong> cuts colored by depth, rapid moves, arcs, helices and drilling cycles. The slider goes through the program.</span><span data-l="tr"><strong>CNC:</strong> derinliğe göre renklenen kesimler, hızlı hareketler, yaylar, helisler ve delme çevrimleri. Kaydırıcı program boyunca ilerler.</span></li>
+                    <li><span data-l="en"><strong>Print details:</strong> size, layers and filament length, and the printing time when the file states it.</span><span data-l="tr"><strong>Baskı bilgileri:</strong> boyut, katman sayısı ve filament uzunluğu; dosyada yazıyorsa baskı süresi de görünür.</span></li>
+                    <li><span data-l="en"><strong>Thumbnails:</strong> shown in Finder.</span><span data-l="tr"><strong>Küçük resimler:</strong> Finder&#39;da görünür.</span></li>
+                </ul>
+                <p class="meta-line"><span data-l="en">Macros, variables and subprograms are not run, and the preview says so. Cutter compensation is not applied. Very large files are simplified.</span><span data-l="tr">Makrolar, değişkenler ve alt programlar çalıştırılmaz; önizleme bunu belirtir. Takım yarıçapı telafisi uygulanmaz. Çok büyük dosyalar sadeleştirilir.</span></p>
+                <pre class="command" tabindex="0"><code>brew install --cask furkansariboga/tap/gcode-quick-look</code></pre>
+                <p><a href="https://github.com/furkansariboga/gcode-quick-look"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub&#39;da incele</span></a></p>
+            </section>
+
+            <section class="section" id="fcstd-quick-look">
+                <div class="project-hero">
+                    <img class="logo" src="../images/fcstd-quick-look-icon.png" alt="" width="96" height="96">
+                    <div>
+                        <h2>FCStd Quick Look</h2>
+                        <p class="subtitle"><span data-l="en">FreeCAD documents (.FCStd, .FCStd1, .FCBak)</span><span data-l="tr">FreeCAD belgeleri (.FCStd, .FCStd1, .FCBak)</span></p>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;"><span data-l="en">Select a FreeCAD document in Finder, press Space, and look at the model in 3D. FreeCAD does not have to be installed.</span><span data-l="tr">Finder&#39;da bir FreeCAD belgesi seçip boşluk tuşuna basın, modele 3B olarak bakın. FreeCAD&#39;in kurulu olması gerekmez.</span></p>
+                <div class="screenshots" style="grid-template-columns: minmax(0, 1fr); margin: 20px 0;">
+                    <figure>
+                        <img src="../images/fcstd-quick-look-preview.png" alt="" loading="lazy" width="860" height="620">
+                        <figcaption><span data-l="en">A housing with a shaft and four bolts, in the isometric view</span><span data-l="tr">Mili ve dört cıvatası olan bir gövde, izometrik görünüm</span></figcaption>
+                    </figure>
+                </div>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>Whole model:</strong> parts, bodies, links, arrays and assemblies, each in its place.</span><span data-l="tr"><strong>Modelin tamamı:</strong> parçalar, gövdeler, bağlantılar, diziler ve montajlar kendi yerlerinde görünür.</span></li>
+                    <li><span data-l="en"><strong>Colors:</strong> colors and transparency of objects and single faces; mesh objects too.</span><span data-l="tr"><strong>Renkler:</strong> nesnelerin ve tek tek yüzeylerin rengi ve saydamlığı; ağ (mesh) nesneleri de gösterilir.</span></li>
+                    <li><span data-l="en"><strong>Saved picture:</strong> shown if the document has no 3D shape. Finder also gets thumbnails.</span><span data-l="tr"><strong>Kayıtlı resim:</strong> belgede 3B şekil yoksa gösterilir. Finder&#39;da küçük resimler de görünür.</span></li>
+                    <li><span data-l="en"><strong>With FreeCAD installed:</strong> macOS can prefer FreeCAD&#39;s own preview. A switch in the app, off by default, uses this one instead.</span><span data-l="tr"><strong>FreeCAD kuruluysa:</strong> macOS, FreeCAD&#39;in kendi önizlemesini seçebilir. Uygulamadaki seçenek bunun yerine bu önizlemeyi kullanır; başlangıçta kapalıdır.</span></li>
+                </ul>
+                <p class="meta-line"><span data-l="en">Not shown: parts linked from other files, FEM meshes, textures and drawings. Not affiliated with, or endorsed by, the FreeCAD project.</span><span data-l="tr">Gösterilmeyenler: başka dosyalardan bağlanan parçalar, FEM ağları, dokular ve teknik resimler. FreeCAD projesiyle bağlantılı değildir ve onun tarafından onaylanmamıştır.</span></p>
+                <pre class="command" tabindex="0"><code>brew install --cask furkansariboga/tap/fcstd-quick-look</code></pre>
+                <p><a href="https://github.com/furkansariboga/fcstd-quick-look"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub&#39;da incele</span></a></p>
+            </section>
+
+            <section class="section" id="mesh-quick-look">
+                <div class="project-hero">
+                    <img class="logo" src="../images/mesh-quick-look-icon.png" alt="" width="96" height="96">
+                    <div>
+                        <h2>Mesh Quick Look</h2>
+                        <p class="subtitle"><span data-l="en">VTK (.vtk, .vtu, .vtp, .vts, .vtr, .vti), Gmsh (.msh) and Abaqus input (.inp)</span><span data-l="tr">VTK (.vtk, .vtu, .vtp, .vts, .vtr, .vti), Gmsh (.msh) ve Abaqus girdisi (.inp)</span></p>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;"><span data-l="en">Select a simulation mesh in Finder, press Space, and look at it in 3D, with its results as colors.</span><span data-l="tr">Finder&#39;da bir analiz ağı seçip boşluk tuşuna basın; ağa 3B olarak, sonuçları renklendirilmiş halde bakın.</span></p>
+                <div class="screenshots" style="grid-template-columns: minmax(0, 1fr); margin: 20px 0;">
+                    <figure>
+                        <img src="../images/mesh-quick-look-preview.png" alt="" loading="lazy" width="1800" height="1120">
+                        <figcaption><span data-l="en">A plate with a hole, colored by stress, with a color scale</span><span data-l="tr">Gerilmeye göre renklendirilmiş delikli bir plaka ve renk ölçeği</span></figcaption>
+                    </figure>
+                </div>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>3D view:</strong> rotate, move and zoom, with element edges and the number of nodes and elements.</span><span data-l="tr"><strong>3B görünüm:</strong> döndürme, taşıma ve yakınlaştırma; eleman kenarları, düğüm ve eleman sayısı.</span></li>
+                    <li><span data-l="en"><strong>Results:</strong> a color scale, and a choice of result, component and time step.</span><span data-l="tr"><strong>Sonuçlar:</strong> renk ölçeği; sonuç, bileşen ve zaman adımı seçimi.</span></li>
+                    <li><span data-l="en"><strong>Groups:</strong> a mesh without results is colored by its groups, sets or parts.</span><span data-l="tr"><strong>Gruplar:</strong> sonucu olmayan ağlar gruplarına, kümelerine veya parçalarına göre renklenir.</span></li>
+                    <li><span data-l="en"><strong>Thumbnails:</strong> shown in Finder, for files up to 150 MB.</span><span data-l="tr"><strong>Küçük resimler:</strong> 150 MB&#39;a kadar dosyalar için Finder&#39;da görünür.</span></li>
+                </ul>
+                <p class="meta-line"><span data-l="en">Does not open .odb files, Gmsh 1 or Gmsh 4.0. Data from *INCLUDE and .pvtu is not shown, and a message says so. Curved edges are drawn straight. The largest file is 1.5 GB.</span><span data-l="tr">.odb dosyalarını, Gmsh 1 ve Gmsh 4.0 biçimlerini açmaz. *INCLUDE ve .pvtu ile gelen veriler gösterilmez, bir mesaj bunu yazar. Eğri kenarlar düz çizilir. En büyük dosya 1,5 GB.</span></p>
+                <pre class="command" tabindex="0"><code>brew install --cask furkansariboga/tap/mesh-quick-look</code></pre>
+                <p><a href="https://github.com/furkansariboga/mesh-quick-look"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub&#39;da incele</span></a></p>
+            </section>
+
+            <section class="section" id="circuit-quick-look">
+                <div class="project-hero">
+                    <img class="logo" src="../images/circuit-quick-look-icon.png" alt="" width="96" height="96">
+                    <div>
+                        <h2>Circuit Quick Look</h2>
+                        <p class="subtitle"><span data-l="en">KiCad files (.kicad_pcb, .kicad_sch, .kicad_mod, .kicad_sym)</span><span data-l="tr">KiCad dosyaları (.kicad_pcb, .kicad_sch, .kicad_mod, .kicad_sym)</span></p>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;"><span data-l="en">Select a KiCad board, schematic, footprint or symbol library in Finder, press Space, and look at it. Zoom, move and switch layers.</span><span data-l="tr">Finder&#39;da bir KiCad kartı, şeması, ayak izi veya sembol kütüphanesi seçip boşluk tuşuna basın. Yakınlaştırın, taşıyın ve katmanları açıp kapatın.</span></p>
+                <div class="screenshots" style="grid-template-columns: minmax(0, 1fr); margin: 20px 0;">
+                    <figure>
+                        <img src="../images/circuit-quick-look-preview.png" alt="" loading="lazy" width="1600" height="1137">
+                        <figcaption><span data-l="en">A board with its list of layers</span><span data-l="tr">Bir kart ve katman listesi</span></figcaption>
+                    </figure>
+                </div>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>Boards:</strong> copper, zones, pads and silkscreen, from the front and the back.</span><span data-l="tr"><strong>Kartlar:</strong> bakır, dolgu alanları, pedler ve serigrafi; önden ve arkadan görünüm.</span></li>
+                    <li><span data-l="en"><strong>Layers:</strong> show or hide each layer; Option-click shows one alone.</span><span data-l="tr"><strong>Katmanlar:</strong> her katmanı açıp kapatın; Option ile tıklama yalnızca o katmanı gösterir.</span></li>
+                    <li><span data-l="en"><strong>Schematics and libraries:</strong> symbols, wires, labels and the page frame, and a list of the symbols in a library.</span><span data-l="tr"><strong>Şemalar ve kütüphaneler:</strong> semboller, teller, etiketler ve sayfa çerçevesi; kütüphanedeki sembollerin listesi.</span></li>
+                    <li><span data-l="en"><strong>Appearance:</strong> sharp at every zoom, light and dark, in English and Turkish. Finder also gets thumbnails.</span><span data-l="tr"><strong>Görünüm:</strong> her yakınlıkta net, açık ve koyu görünüm, Türkçe ve İngilizce arayüz. Finder&#39;da küçük resimler de görünür.</span></li>
+                </ul>
+                <p class="meta-line"><span data-l="en">Does not open .sch and .lib files from before KiCad 6. Sub-sheets appear as boxes. No custom drawing sheets and no 3D view. Letter shapes can differ from KiCad. If no KiCad editor is installed, macOS may open these files with this app on a double-click.</span><span data-l="tr">KiCad 6 öncesinin .sch ve .lib dosyalarını açmaz. Alt sayfalar kutu olarak görünür. Özel çizim sayfaları ve 3B görünüm yoktur. Harf biçimleri KiCad&#39;dekinden farklı olabilir. KiCad kurulu değilse macOS bu dosyaları çift tıklamada bu uygulamayla açabilir.</span></p>
+                <pre class="command" tabindex="0"><code>brew install --cask furkansariboga/tap/circuit-quick-look</code></pre>
+                <p><a href="https://github.com/furkansariboga/circuit-quick-look"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub&#39;da incele</span></a></p>
+            </section>
+
+            <section class="section" id="pcb-layer-quick-look">
+                <div class="project-hero">
+                    <img class="logo" src="../images/pcb-layer-quick-look-icon.png" alt="" width="96" height="96">
+                    <div>
+                        <h2>PCB Layer Quick Look</h2>
+                        <p class="subtitle"><span data-l="en">Gerber files (.gbr, .gtl, .gbl, .gko and others) and drill files (.drl, .xln, .exc, .ncd)</span><span data-l="tr">Gerber dosyaları (.gbr, .gtl, .gbl, .gko ve diğerleri) ve delik dosyaları (.drl, .xln, .exc, .ncd)</span></p>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;"><span data-l="en">Select a Gerber or drill file in Finder, press Space, and see that layer of the circuit board. The drawing stays sharp however far you zoom in.</span><span data-l="tr">Finder&#39;da bir Gerber veya delik dosyası seçip boşluk tuşuna basın, devre kartının o katmanını görün. Ne kadar yakınlaştırırsanız yakınlaştırın çizim net kalır.</span></p>
+                <div class="screenshots" style="grid-template-columns: minmax(0, 1fr); margin: 20px 0;">
+                    <figure>
+                        <img src="../images/pcb-layer-quick-look-preview.png" alt="" loading="lazy" width="2000" height="703">
+                        <figcaption><span data-l="en">A copper layer with traces, pads and areas, and a drill file with its table of tools</span><span data-l="tr">Yolları, pedleri ve alanları olan bir bakır katman ve takım tablosuyla bir delik dosyası</span></figcaption>
+                    </figure>
+                </div>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>Gerber:</strong> RS-274X and X2, with macros, blocks, repeats and clear polarity.</span><span data-l="tr"><strong>Gerber:</strong> RS-274X ve X2; makrolar, bloklar, tekrarlar ve silen (clear) kutuplar desteklenir.</span></li>
+                    <li><span data-l="en"><strong>Drill files:</strong> a table of the tools, with a color for each one.</span><span data-l="tr"><strong>Delik dosyaları:</strong> her takım için ayrı renk ve takım tablosu.</span></li>
+                    <li><span data-l="en"><strong>Position:</strong> the pointer position in millimeters or inches.</span><span data-l="tr"><strong>Konum:</strong> imlecin yeri milimetre veya inç olarak görünür.</span></li>
+                    <li><span data-l="en"><strong>Appearance:</strong> colors by layer, light and dark, in English and Turkish. Finder also gets thumbnails.</span><span data-l="tr"><strong>Görünüm:</strong> katmana göre renkler, açık ve koyu görünüm, Türkçe ve İngilizce arayüz. Finder&#39;da küçük resimler de görünür.</span></li>
+                </ul>
+                <p class="meta-line"><span data-l="en">Shows one file at a time and does not stack layers. No design rule check, cutter compensation or RS-274D. Very detailed files are shown in part. The largest file is 300 MB.</span><span data-l="tr">Her seferinde tek dosya gösterir, katmanları üst üste koymaz. Tasarım kuralı denetimi, takım yarıçapı telafisi ve RS-274D yoktur. Çok ayrıntılı dosyaların bir kısmı gösterilir. En büyük dosya 300 MB.</span></p>
+                <pre class="command" tabindex="0"><code>brew install --cask furkansariboga/tap/pcb-layer-quick-look</code></pre>
+                <p><a href="https://github.com/furkansariboga/pcb-layer-quick-look"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub&#39;da incele</span></a></p>
+            </section>
+
+            <section class="section" id="data-quick-look">
+                <div class="project-hero">
+                    <img class="logo" src="../images/data-quick-look-icon.png" alt="" width="96" height="96">
+                    <div>
+                        <h2>Data Quick Look</h2>
+                        <p class="subtitle"><span data-l="en">SQLite (.sqlite, .db, .gpkg and others), Parquet (.parquet, .pq) and HDF5 (.h5, .hdf5, .nc4 and others)</span><span data-l="tr">SQLite (.sqlite, .db, .gpkg ve diğerleri), Parquet (.parquet, .pq) ve HDF5 (.h5, .hdf5, .nc4 ve diğerleri)</span></p>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;"><span data-l="en">Select a SQLite, Parquet or HDF5 file in Finder, press Space, and look at its tables.</span><span data-l="tr">Finder&#39;da bir SQLite, Parquet veya HDF5 dosyası seçip boşluk tuşuna basın, içindeki tablolara bakın.</span></p>
+                <div class="screenshots" style="grid-template-columns: minmax(0, 1fr); margin: 20px 0;">
+                    <figure>
+                        <img src="../images/data-quick-look-preview.png" alt="" loading="lazy" width="1800" height="1120">
+                        <figcaption><span data-l="en">A table of a made-up SQLite database, with a list of its other tables</span><span data-l="tr">Örnek bir SQLite veritabanından bir tablo ve diğer tabloların listesi</span></figcaption>
+                    </figure>
+                </div>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>Tables:</strong> a list of tables, or the HDF5 tree, beside a grid that you can scroll.</span><span data-l="tr"><strong>Tablolar:</strong> tablo listesi veya HDF5 ağacı, yanında kaydırılabilen bir tablo.</span></li>
+                    <li><span data-l="en"><strong>Structure:</strong> column types, keys, row groups and attributes.</span><span data-l="tr"><strong>Yapı:</strong> sütun tipleri, anahtarlar, satır grupları ve öznitelikler.</span></li>
+                    <li><span data-l="en"><strong>Large files:</strong> only a part is read, and the preview says so.</span><span data-l="tr"><strong>Büyük dosyalar:</strong> yalnızca bir bölümü okunur ve önizleme bunu yazar.</span></li>
+                    <li><span data-l="en"><strong>Read only:</strong> the app never changes the file.</span><span data-l="tr"><strong>Salt okunur:</strong> uygulama dosyayı hiçbir zaman değiştirmez.</span></li>
+                </ul>
+                <p class="meta-line"><span data-l="en">Shows the first 1,000 rows and 200 columns, without search or sorting. Changes that are still in a -wal file are not read, and a warning says so. No encrypted files, HDF4, classic NetCDF or HDF5 plugin codecs. macOS blocks thumbnails for .sqlite, .sqlite3 and .db. The interface is in English.</span><span data-l="tr">İlk 1.000 satırı ve 200 sütunu gösterir; arama ve sıralama yoktur. Henüz -wal dosyasında duran değişiklikler okunmaz, bir uyarı bunu yazar. Şifreli dosyalar, HDF4, klasik NetCDF ve HDF5 eklenti sıkıştırmaları desteklenmez. macOS .sqlite, .sqlite3 ve .db için küçük resimleri engeller. Arayüz İngilizcedir.</span></p>
+                <pre class="command" tabindex="0"><code>brew install --cask furkansariboga/tap/data-quick-look</code></pre>
+                <p><a href="https://github.com/furkansariboga/data-quick-look"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub&#39;da incele</span></a></p>
+            </section>
+
+            <section class="section" id="markdown-quick-look">
+                <div class="project-hero">
+                    <img class="logo" src="../images/markdown-quick-look-icon.png" alt="" width="96" height="96">
+                    <div>
+                        <h2>Markdown Quick Look</h2>
+                        <p class="subtitle"><span data-l="en">Markdown (.md, .markdown, .mkd and others)</span><span data-l="tr">Markdown (.md, .markdown, .mkd ve diğerleri)</span></p>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;"><span data-l="en">Select a Markdown file in Finder, press Space, and read it as a finished page.</span><span data-l="tr">Finder&#39;da bir Markdown dosyası seçip boşluk tuşuna basın, onu hazır bir sayfa gibi okuyun.</span></p>
+                <div class="screenshots" style="grid-template-columns: minmax(0, 1fr); margin: 20px 0;">
+                    <figure>
+                        <img src="../images/markdown-quick-look-preview.png" alt="" loading="lazy" width="1935" height="1380">
+                        <figcaption><span data-l="en">The same Markdown file in light and in dark mode</span><span data-l="tr">Aynı Markdown dosyası açık ve koyu görünümde</span></figcaption>
+                    </figure>
+                </div>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>Text:</strong> tables, task lists, footnotes, alerts and front matter.</span><span data-l="tr"><strong>Metin:</strong> tablolar, görev listeleri, dipnotlar, uyarı kutuları ve üst bilgi (front matter).</span></li>
+                    <li><span data-l="en"><strong>Code:</strong> colored, in light and dark appearance.</span><span data-l="tr"><strong>Kod:</strong> açık ve koyu görünümde renklendirilir.</span></li>
+                    <li><span data-l="en"><strong>Math and diagrams:</strong> LaTeX math and Mermaid diagrams, without JavaScript.</span><span data-l="tr"><strong>Formüller ve diyagramlar:</strong> LaTeX formülleri ve Mermaid diyagramları, JavaScript olmadan.</span></li>
+                    <li><span data-l="en"><strong>Private:</strong> nothing is loaded from the network. Images beside the file are shown.</span><span data-l="tr"><strong>Gizlilik:</strong> ağdan hiçbir şey yüklenmez. Dosyanın yanındaki resimler gösterilir.</span></li>
+                </ul>
+                <p class="meta-line"><span data-l="en">Shows the first 1 MB of a file. Images from the web appear as labels. macOS asks once for folder access when a file in Documents, Desktop or Downloads has images beside it.</span><span data-l="tr">Dosyanın ilk 1 MB&#39;ını gösterir. Web&#39;deki resimler etiket olarak görünür. Belgeler, Masaüstü veya İndirilenler klasöründeki bir dosyanın yanında resim varsa macOS bir kez klasör izni ister.</span></p>
+                <pre class="command" tabindex="0"><code>brew install --cask furkansariboga/tap/markdown-quick-look</code></pre>
+                <p><a href="https://github.com/furkansariboga/markdown-quick-look"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub&#39;da incele</span></a></p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title"><span data-l="en">Installation</span><span data-l="tr">Kurulum</span></h2>
+                <p><span data-l="en">Each app is separate, so install only the ones you need. Run the app&#39;s <a href="https://brew.sh">Homebrew</a> command in Terminal, then open the app once, so that macOS finds the preview extension. Open it once again after each <code>brew upgrade</code>.</span><span data-l="tr">Uygulamalar birbirinden ayrıdır; yalnızca ihtiyacınız olanı kurun. Uygulamanın <a href="https://brew.sh/tr/">Homebrew</a> komutunu Terminal&#39;de çalıştırın, ardından uygulamayı bir kez açın; macOS önizleme uzantısını böylece bulur. Her <code>brew upgrade</code> sonrasında da bir kez açın.</span></p>
+                <p><span data-l="en">The apps are not notarized by Apple. The Homebrew install removes the macOS quarantine mark from the installed app only, so Gatekeeper does not check it. Homebrew needs macOS 11 or later. To install without it, use the zip steps in each app&#39;s README on GitHub.</span><span data-l="tr">Uygulamalar Apple tarafından onaylanmış (notarized) değildir. Homebrew kurulumu, macOS karantina işaretini yalnızca kurulan uygulamadan kaldırır; bu yüzden Gatekeeper uygulamayı denetlemez. Homebrew için macOS 11 veya sonrası gerekir. Homebrew olmadan kurmak için her uygulamanın GitHub&#39;daki README dosyasında zip adımları var.</span></p>
+                <p><span data-l="en">For STEP, STL and other 3D CAD files, see <a href="cad-quick-look.html">CAD Quick Look</a>.</span><span data-l="tr">STEP, STL ve diğer 3B CAD dosyaları için <a href="cad-quick-look.html">CAD Quick Look</a> sayfasına bakın.</span></p>
+                <p class="meta-line"><span data-l="en">File format and program names belong to their owners and only say which files an app opens. These apps are independent and not affiliated with, or endorsed by, the owners.</span><span data-l="tr">Dosya biçimi ve program adları sahiplerine aittir ve yalnızca bir uygulamanın hangi dosyaları açtığını belirtir. Bu uygulamalar bağımsızdır; ad sahipleriyle bağlantılı değildir ve onlar tarafından onaylanmamıştır.</span></p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <span>&copy; {{ site.time | date: "%Y" }} Asil. <span data-l="en">All rights reserved.</span><span data-l="tr">Tüm hakları saklıdır.</span></span>
+            <span><span data-l="en">Last updated:</span><span data-l="tr">Son güncelleme:</span> <time class="site-updated" datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%Y-%m-%d" }}</time></span>
+        </div>
+    </footer>
+</body>
+
+</html>
