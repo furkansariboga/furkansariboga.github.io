@@ -155,6 +155,7 @@ p {
     font-size: 0.95rem;
     padding: 6px 10px;
     border-radius: 6px;
+    white-space: nowrap;
 }
 
 .site-nav a:hover {
