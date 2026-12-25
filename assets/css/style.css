@@ -349,6 +349,49 @@ main {
     vertical-align: middle;
 }
 
+/* ---------- One mod in several versions ---------- */
+
+.mod-versions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+    gap: 16px;
+    margin: 16px 0;
+}
+
+.mod-version {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.mod-version-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.mod-version-head .logo {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+}
+
+.mod-version h4,
+.mod-version-head p {
+    margin: 0;
+}
+
+.mod-version h4 {
+    font-size: 1rem;
+}
+
+.mod-version .links {
+    margin-top: auto;
+}
+
 /* ---------- Project page header ---------- */
 
 .project-hero {
