@@ -77,21 +77,31 @@
                         </div>
                     </div>
                 </article>
+                <article class="project-card paper-card" id="gear-design-benchmark">
+                    <div>
+                        <h3>Ask or Invent? An Open Benchmark for Text-to-Gear Design with Checks on the Built Solid and on Missing Information</h3>
+                        <p class="meta-line">Furkan Sarıboğa · <span data-l="en">26 December 2026</span><span data-l="tr">26 Aralık 2026</span> · <span data-l="en">version</span><span data-l="tr">sürüm</span> 1.0.0 · <span data-l="en">AI-assisted research report, not peer reviewed</span><span data-l="tr">yapay zekâ destekli araştırma raporu, hakem değerlendirmesinden geçmedi</span> · CC BY 4.0</p>
+                        <p><span data-l="en">Text-to-CAD systems are usually scored by how similar the output is to a reference. For gears this is not enough: a gear that looks right can have the wrong tooth count, module or centre distance, and a system can invent a missing value without telling the user. This report presents an open benchmark of 706 single-message gear design requests, all written by an AI model, for spur gears and gear pairs, gearboxes, and helical, internal, rack and straight bevel gears. About one third of the requests have a missing value, impossible values or an out-of-scope ask. For requests that should give a part, the built solid is measured against textbook gear formulas; for the others, the benchmark checks whether the system asks, refuses or invents a value. Without training on the new gear types, the small models score low. The untrained 0.5B model does no better than a system that refuses every request (15 to 21%), and the spur model built 8 of 138 complete requests correctly. These are baselines only, and no person checked the expected answers. The requests, expected answers, checking code and results are released under open licences.</span><span data-l="tr">Metinden CAD üreten sistemler genellikle çıktının bir referansa ne kadar benzediğiyle puanlanır. Dişliler için bu yeterli değildir: doğru görünen bir dişlinin diş sayısı, modülü veya eksen mesafesi yanlış olabilir; bir sistem de eksik bir değeri kullanıcıya söylemeden uydurabilir. Bu rapor, tamamı yapay zekâ tarafından yazılmış 706 tek mesajlık dişli tasarım isteğinden oluşan açık bir test seti sunar: düz dişliler ve dişli çiftleri, dişli kutuları, helisel, iç, kremayer ve düz konik dişliler. İsteklerin yaklaşık üçte birinde eksik bir değer, geçerli bir dişli veremeyecek değerler veya kapsam dışı bir istek vardır. Parça vermesi gereken isteklerde oluşturulan katı, ders kitabı dişli formüllerine göre ölçülür; diğerlerinde sistemin sorup sormadığı, reddedip etmediği veya değer uydurup uydurmadığı kontrol edilir. Yeni dişli türleri için eğitim almadan küçük modeller düşük puan alır. Eğitimsiz 0.5B model, her isteği reddeden bir sistemden daha iyi sonuç vermez (%15 ile %21), düz dişli modeli ise 138 eksiksiz isteğin yalnızca 8'inde doğru parçayı oluşturdu. Bunlar yalnızca başlangıç değerleridir ve beklenen cevapları hiçbir kişi kontrol etmedi. İstekler, beklenen cevaplar, kontrol kodu ve sonuçlar açık lisanslarla yayımlanır.</span></p>
+                        <div class="paper-actions">
+                            <a class="button primary" href="gear-design-benchmark-v1.0.0.pdf" target="_blank" rel="noopener"><span data-l="en">Read the report</span><span data-l="tr">Raporu oku</span></a>
+                            <a class="button" href="gear-design-benchmark-v1.0.0.pdf" download><span data-l="en">Download PDF</span><span data-l="tr">PDF indir</span></a>
+                            <a class="button" href="https://github.com/furkansariboga/gear-design-benchmark"><span data-l="en">Code and data on GitHub</span><span data-l="tr">Kod ve veriler GitHub'da</span></a>
+                            <a class="button" href="https://github.com/furkansariboga/gear-design-benchmark/releases/tag/v1.0.0"><span data-l="en">Release v1.0.0</span><span data-l="tr">Sürüm v1.0.0</span></a>
+                        </div>
+                        <div class="pdf-frame">
+                            <iframe src="gear-design-benchmark-v1.0.0.pdf#view=FitH" title="Ask or Invent (PDF)" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </article>
             </div>
 
             <h2 class="section-title" style="margin-top: 40px;"><span data-l="en">In progress</span><span data-l="tr">Devam edenler</span></h2>
-            <p class="muted"><span data-l="en">These reports are not finished. They will be added here when they are.</span><span data-l="tr">Bu raporlar henüz bitmedi. Bittiklerinde buraya eklenecek.</span></p>
+            <p class="muted"><span data-l="en">This report is not finished. It will be added here when it is.</span><span data-l="tr">Bu rapor henüz bitmedi. Bittiğinde buraya eklenecek.</span></p>
             <div class="project-list">
                 <article class="project-card">
                     <div>
                         <h3>How Much Synthetic Data Does a Tiny Model Need?<span class="tag"><span data-l="en">In progress</span><span data-l="tr">Devam ediyor</span></span></h3>
                         <p><span data-l="en">How the amount of synthetic training data changes the results of a very small model on the gear design task.</span><span data-l="tr">Sentetik eğitim verisinin miktarı, çok küçük bir modelin dişli tasarımı görevindeki sonuçlarını nasıl değiştirir.</span></p>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <div>
-                        <h3>Ask or Invent? An Open Benchmark for Text-to-Gear Design<span class="tag"><span data-l="en">In progress</span><span data-l="tr">Devam ediyor</span></span></h3>
-                        <p><span data-l="en">An open benchmark that tests whether a model asks for missing values or makes them up when it designs gears from text. The title is provisional.</span><span data-l="tr">Bir modelin metinden dişli tasarlarken eksik değerleri sorup sormadığını ya da uydurup uydurmadığını ölçen açık bir test seti. Başlık geçicidir.</span></p>
                     </div>
                 </article>
             </div>
