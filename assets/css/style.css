@@ -358,6 +358,11 @@ main {
     margin: 16px 0;
 }
 
+.mod-versions-title {
+    margin: 24px 0 0.35rem;
+    font-size: 1rem;
+}
+
 .mod-version {
     display: flex;
     flex-direction: column;
