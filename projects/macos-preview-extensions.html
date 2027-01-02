@@ -61,7 +61,7 @@
 brew install --cask furkansariboga/tap/asil-preview-toolkit
 open /Applications/*"Quick Look.app"</code></pre>
                 <ul class="check-list">
-                    <li><span data-l="en">Run the last line again after each <code>brew upgrade</code>. It also opens CAD Quick Look if you have it.</span><span data-l="tr">Son satırı her <code>brew upgrade</code> sonrasında yeniden çalıştırın. CAD Quick Look kuruluysa onu da açar.</span></li>
+                    <li><span data-l="en">Run the last line again after each <code>brew upgrade</code>.</span><span data-l="tr">Son satırı her <code>brew upgrade</code> sonrasında yeniden çalıştırın.</span></li>
                     <li><span data-l="en">Apps that you already installed are kept.</span><span data-l="tr">Önceden kurduğunuz uygulamalar olduğu gibi kalır.</span></li>
                     <li><span data-l="en">To update the apps, run <code>brew upgrade</code>. Upgrading only the set does not update them.</span><span data-l="tr">Uygulamaları güncellemek için <code>brew upgrade</code> çalıştırın. Yalnızca paketi güncellemek uygulamaları güncellemez.</span></li>
                     <li><span data-l="en">To remove a single app, uninstall the set first. This keeps the apps; then uninstall the one you do not want.</span><span data-l="tr">Tek bir uygulamayı kaldırmak için önce paketi kaldırın. Uygulamalar yerinde kalır; sonra istemediğinizi kaldırın.</span></li>
@@ -69,6 +69,7 @@ open /Applications/*"Quick Look.app"</code></pre>
                 <p><span data-l="en">To install only some of them, use the command under each app.</span><span data-l="tr">Yalnızca bazılarını kurmak için her uygulamanın altındaki komutu kullanın.</span></p>
             </section>
             <div class="actions">
+                <a class="button" href="#cad-quick-look"><span data-l="en">CAD models</span><span data-l="tr">CAD modelleri</span></a>
                 <a class="button" href="#drawing-quick-look"><span data-l="en">Drawings</span><span data-l="tr">Teknik çizimler</span></a>
                 <a class="button" href="#gcode-quick-look"><span data-l="en">G-code</span><span data-l="tr">G-code</span></a>
                 <a class="button" href="#fcstd-quick-look"><span data-l="en">FCStd</span><span data-l="tr">FCStd</span></a>
@@ -79,6 +80,32 @@ open /Applications/*"Quick Look.app"</code></pre>
                 <a class="button" href="#markdown-quick-look"><span data-l="en">Markdown</span><span data-l="tr">Markdown</span></a>
                 <a class="button" href="#code-quick-look"><span data-l="en">Code</span><span data-l="tr">Kod</span></a>
             </div>
+
+            <section class="section" id="cad-quick-look">
+                <div class="project-hero">
+                    <img class="logo" src="../images/cad-quick-look-icon.png" alt="" width="96" height="96">
+                    <div>
+                        <h2>CAD Quick Look</h2>
+                        <p class="subtitle"><span data-l="en">CAD models (STEP, IGES, Open CASCADE BREP) and mesh models (STL, 3MF, AMF, OBJ, PLY, OFF)</span><span data-l="tr">CAD modelleri (STEP, IGES, Open CASCADE BREP) ve ağ (mesh) modelleri (STL, 3MF, AMF, OBJ, PLY, OFF)</span></p>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;"><span data-l="en">Select a CAD file in Finder, press Space, and look at it in 3D without opening a CAD program.</span><span data-l="tr">Finder&#39;da bir CAD dosyası seçip boşluk tuşuna basın; model, CAD programı açmadan 3B olarak görünsün.</span></p>
+                <div class="screenshots" style="grid-template-columns: minmax(0, 1fr); margin: 20px 0;">
+                    <figure>
+                        <img src="../images/cad-quick-look-preview.png" alt="" loading="lazy" width="1586" height="1040">
+                        <figcaption><span data-l="en">A machine part from a STEP file, in the isometric view</span><span data-l="tr">STEP dosyasından bir makine parçası, izometrik görünüm</span></figcaption>
+                    </figure>
+                </div>
+                <ul class="check-list">
+                    <li><span data-l="en"><strong>Rotate, move and zoom:</strong> works with a trackpad or a mouse; a double-click shows the whole model.</span><span data-l="tr"><strong>Döndürme, taşıma ve yakınlaştırma:</strong> trackpad veya fare ile çalışır; çift tıklama tüm modeli gösterir.</span></li>
+                    <li><span data-l="en"><strong>Standard views:</strong> switch between them from the bar at the bottom of the preview.</span><span data-l="tr"><strong>Standart görünümler:</strong> önizlemenin altındaki çubuktan seçilir.</span></li>
+                    <li><span data-l="en"><strong>Colors:</strong> shown where the file has them. Finder also gets thumbnails.</span><span data-l="tr"><strong>Renkler:</strong> dosyada varsa gösterilir. Finder&#39;da küçük resimler de görünür.</span></li>
+                    <li><span data-l="en"><strong>Private:</strong> the app does not use the network. The extensions run in the macOS sandbox and can only read the file that is shown.</span><span data-l="tr"><strong>Gizlilik:</strong> uygulama ağ bağlantısı kullanmaz. Uzantılar macOS korumalı alanında (sandbox) çalışır ve yalnızca gösterilen dosyayı okuyabilir.</span></li>
+                </ul>
+                <p class="meta-line"><span data-l="en">On macOS 26 and later, Apple&#39;s own viewer opens STL, OBJ and PLY files first. A switch in the app lets you use CAD Quick Look for them too. If you turned it on, turn it off before you uninstall the app.</span><span data-l="tr">macOS 26 ve sonrasında STL, OBJ ve PLY dosyalarını önce Apple&#39;ın kendi görüntüleyicisi açar. Uygulamadaki bir seçenekle bunlar için de CAD Quick Look&#39;u kullanabilirsiniz. Bu seçeneği açtıysanız uygulamayı kaldırmadan önce kapatın.</span></p>
+                <pre class="command" tabindex="0"><code>brew install --cask furkansariboga/tap/cad-quick-look</code></pre>
+                <p><a href="https://github.com/furkansariboga/cad-quick-look"><span data-l="en">View on GitHub</span><span data-l="tr">GitHub&#39;da incele</span></a></p>
+            </section>
 
             <section class="section" id="drawing-quick-look">
                 <div class="project-hero">
@@ -324,7 +351,6 @@ open /Applications/*"Quick Look.app"</code></pre>
                 <h2 class="section-title"><span data-l="en">Installation</span><span data-l="tr">Kurulum</span></h2>
                 <p><span data-l="en">Each app is separate, so install only the ones you need. Run the app&#39;s <a href="https://brew.sh">Homebrew</a> command in Terminal, then open the app once, so that macOS finds the preview extension. Open it once again after each <code>brew upgrade</code>.</span><span data-l="tr">Uygulamalar birbirinden ayrıdır; yalnızca ihtiyacınız olanı kurun. Uygulamanın <a href="https://brew.sh/tr/">Homebrew</a> komutunu Terminal&#39;de çalıştırın, ardından uygulamayı bir kez açın; macOS önizleme uzantısını böylece bulur. Her <code>brew upgrade</code> sonrasında da bir kez açın.</span></p>
                 <p><span data-l="en">The apps are not notarized by Apple. The Homebrew install removes the macOS quarantine mark from the installed app only, so Gatekeeper does not check it. Homebrew needs macOS 11 or later. To install without it, use the zip steps in each app&#39;s README on GitHub.</span><span data-l="tr">Uygulamalar Apple tarafından onaylanmış (notarized) değildir. Homebrew kurulumu, macOS karantina işaretini yalnızca kurulan uygulamadan kaldırır; bu yüzden Gatekeeper uygulamayı denetlemez. Homebrew için macOS 11 veya sonrası gerekir. Homebrew olmadan kurmak için her uygulamanın GitHub&#39;daki README dosyasında zip adımları var.</span></p>
-                <p><span data-l="en">For STEP, STL and other 3D CAD files, see <a href="cad-quick-look.html">CAD Quick Look</a>.</span><span data-l="tr">STEP, STL ve diğer 3B CAD dosyaları için <a href="cad-quick-look.html">CAD Quick Look</a> sayfasına bakın.</span></p>
                 <p class="meta-line"><span data-l="en">File format and program names belong to their owners and only say which files an app opens. These apps are independent and not affiliated with, or endorsed by, the owners.</span><span data-l="tr">Dosya biçimi ve program adları sahiplerine aittir ve yalnızca bir uygulamanın hangi dosyaları açtığını belirtir. Bu uygulamalar bağımsızdır; ad sahipleriyle bağlantılı değildir ve onlar tarafından onaylanmamıştır.</span></p>
             </section>
         </div>
